@@ -1,0 +1,2 @@
+this is the snake game file and i am adding content for the use of other project,
+since i am working on the RepoMind project which uses RAG system for github repo and give answers to users, and this snake repo is using there as part of testing so whatever changes done after this will comes to under testing part
